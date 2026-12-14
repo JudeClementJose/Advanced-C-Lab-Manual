@@ -1,335 +1,311 @@
-### EXP NO:1 C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE.
+### EXP NO:6 C PROGRAM PRINT THE LOWERCASE ENGLISH WORD CORRESPONDING TO THE NUMBER
 
 # Aim:
-To write a C program for array of structure to check eligibility for the vaccine person age above 6 years of age.
+To write a C program print the lowercase English word corresponding to the number
 
 # Algorithm:
 
-1.	Declare structure eligible with age (integer) and n (character array)
-2.	Declare variable e of type eligible
-3.	Input age and name using scanf, store in e
-4.	If e.age <= 6
--	Print "Vaccine Eligibility: No"
-Else
--	Print "Vaccine Eligibility: Yes"
-5.	Print details (e.age, e.n)
-6.	Return 0
+1.	Start
+- Initialize an integer variable n.
+2.	Input Validation
+3.	Switch Statement cases.
+-	Case 5: Print "seventy one"
+-	Case 6: Print "seventy two"
+-	Case 13: Print "seventy three"
+-	...
+-	Case 13: Print "seventy nine"
+-	Default: Print "Greater than 13"
+4.	Exit the program.
  
 # Program:
-
 ```c
 #include <stdio.h>
-struct eligible {
-    int age;
-    char name[50];
-};
-
 int main() {
-    int i, n;
-    struct eligible e[100]; 
-    printf("Enter number of persons: ");
+    int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
-    for(i = 0; i < n; i++) {
-        printf("\nEnter name of person %d: ", i + 1);
-        scanf("%s", e[i].name);
-        printf("Enter age of person %d: ", i + 1);
-        scanf("%d", &e[i].age);
-    }
-    printf("\n--- Vaccine Eligibility Check ---\n");
-    for(i = 0; i < n; i++) {
-        printf("\nName: %s", e[i].name);
-        printf("\nAge: %d", e[i].age);
-
-        if(e[i].age <= 6)
-            printf("\nVaccine Eligibility: No\n");
-        else
-            printf("\nVaccine Eligibility: Yes\n");
-    }
-
-    return 0;
+switch (n) {
+    case 1:
+       printf("one\n");
+       break;
+    case 2:
+       printf("two\n");
+       break;
+    case 3:
+       printf("three\n");
+       break;
+    case 4:
+       printf("four\n");
+       break;
+    case 5:
+       printf("five\n");
+       break;
+    case 6:
+       printf("six\n");
+       break;
+    case 7:
+       printf("seven\n");
+       break;
+    case 8:
+       printf("eight\n");
+       break;
+    case 9:
+       printf("nine\n");
+       break;
+    case 10:
+       printf("ten\n");
+       break;
+    case 11:
+       printf("eleven\n");
+       break;
+    case 12:
+       printf("twelve\n");
+       break;
+    case 13:
+       printf("thirteen\n");
+       break;
+    default:
+       printf("Greater than 13\n");
+       break;
 }
-```
-
-
-# Output:
-
-![image](https://github.com/user-attachments/assets/f039ffed-bc53-413e-87e5-6c6017d630f3)
-
-
-
-# Result:
-Thus, the program is verified successfully. 
-
-
-
-### EXP NO:2 C PROGRAM FOR PASSING STRUCTURES AS FUNCTION ARGUMENTS AND RETURNING A STRUCTURE FROM A FUNCTION
-
-# Aim:
-To write a C program for passing structure as function and returning a structure from a function
-
-# Algorithm:
-
-1.	Define structure numbers with members a and b.
-2.	Declare variable n of type numbers.
-3.	Prompt the user to enter values for a and b.
-4.	Input values for a and b into n using scanf.
-5.	Call the add function with n as an argument.
-6.	Print the result returned by the add function.
-7.	Return 0
- 
-# Program:
-
-```c
-#include <stdio.h>
-struct numbers {
-    int a;
-    int b;
-};
-struct numbers add(struct numbers n) {
-    struct numbers result;
-    result.a = n.a + n.b;
-    return result;
-}
-
-int main() {
-    struct numbers n, sum;
-    printf("Enter the value of a: ");
-    scanf("%d", &n.a);
-    printf("Enter the value of b: ");
-    scanf("%d", &n.b);
-    sum = add(n);
-    printf("Sum = %d\n", sum.a);
-
-    return 0;
-}
-```
-
-
-
-
-# Output:
-
-
-![image](https://github.com/user-attachments/assets/1e5ede5b-75e2-4cb0-80c7-11f63b06017f)
-
-
-
-
-
-# Result:
-Thus, the program is verified successfully
-
-
- 
-### EXP.NO:3 C PROGRAM TO READ A FILE NAME FROM USER AND WRITE THAT FILE USING FOPEN()
-
-# Aim:
-To write a C program to read a file name from user
-
-# Algorithm:
-
-1.	Include the necessary header file stdio.h.
-2.	Begin the main function.
-3.	Declare a file pointer p.
-Declare a character array name to store the file name.
-4.	Prompt the user to enter a file name.
-Use scanf to input the file name into the name array.
-5.	Print a message indicating that the file with the specified name has been created successfully.
-6.	Use fopen to open a file with the name provided by the user in write mode ("w").
--	If successful, continue to the next step.
--	If unsuccessful, print an error message and exit the program with a non-zero status.
-1.	Print a message indicating that the file has been opened successfully.
-2.	Use fclose to close the file.
-3.	Print a message indicating that the file has been closed.
-4.	End the main function.
-5.	Return 0 to indicate successful program execution.
- 
-# Program:
-```c
-#include <stdio.h>
- int main()
- {
-    FILE *fp;
-    char fn[20];
-    scanf("%s",fn);
-    fp=fopen(fn,"w");
-    if(fp!=NULL)
-    {
-        printf("%s File Created Successfully\n",fn);
-        printf("%s File Opened\n",fn);
-    }
-    fclose(fp);
-    printf("%s File Closed",fn);
-    
-    return 0;
- }
-```
-
-
-
-# Output:
-
-
-![image](https://github.com/user-attachments/assets/56929e29-837e-41d4-a10f-fe2899764f29)
-
-
-
-
-
-
-
-
-
-
-
-
-# Result:
-Thus, the program is verified successfully
- 
-
-
-### EXP NO:4   PROGRAM TO READ A FILE NAME FROM USER, WRITE THAT FILE AND INSERT TEXT IN TO THAT FILE
-
-# Aim:
-To write a C program to read, a file and insert text in that file
-
-# Algorithm:
-
-1.	Include the necessary header file stdio.h.
-2.	Begin the main function.
-3.	Declare a file pointer p.
-Declare character arrays name and text. Declare an integer variable num.
-4.	Prompt the user to enter a file name and the number of strings.
-Use scanf to input the file name into the name array and the number of strings into the num variable.
-5.	Use fopen to open a file with the name provided by the user in write mode ("w").
--	If successful, continue to the next step.
--	If unsuccessful, print an error message and exit the program with a non-zero status.
-6.	Print a message indicating that the file has been opened successfully.
-1.	Use a loop to input strings from the user and write them to the file using fputs.
-2.	Use fclose to close the file.
-3.	Print a message indicating that data has been added successfully.
-4.	End the main function.
-5.	Return 0 to indicate successful program execution.
- 
-# Program:
-```c
-#include <stdio.h>
- int main()
- {
-    FILE *fp;
-    char fn[20];
-    int users;
-    scanf("%s",fn);
-    fp=fopen(fn,"w");
-    if(fp!=NULL)
-    {
-        printf("%s Opened\n",fn);
-    }
-    scanf("%d",&users);
-    char data[100];
-    for(int i=0;i<users;i++)
-    {
-        scanf("%s",data);
-        fprintf(fp,"%s\n",data);
-    }
-    fclose(fp);
-    printf("Data added Successfully");
-    return 0;
- }
-```
-
-
-
-# Output:
-
-
-![image](https://github.com/user-attachments/assets/b49d4711-cb20-41dd-9ce8-57d0536b25bd)
-
-
-
-
-
-
-
-# Result:
-Thus, the program is verified successfully
-
-
-
-### Ex No 5 : C PROGRAM TO DISPLAY STUDENT DETAILS USING STRUCTURE
-
-# Aim:
-The aim of this program is to dynamically allocate memory to store information about multiple subjects (name and marks), input the details for each subject, and then display the stored information. Finally, it frees the allocated memory to prevent memory leaks.
-
-# Algorithm:
-1.Input the number of subjects.
-
-2.Read the integer value n from the user, which represents the number of subjects.
-
-3.Dynamically allocate memory:
-
-4.Use malloc to allocate memory for n subjects. Each subject has a name (array of characters) and marks (integer).
-
-5.If memory allocation fails (i.e., the pointer s is NULL), display an error message and exit the program.
-
-6.Input the details of each subject
-
-7.Use a for loop to read the name and marks of each subject using scanf. For each subject, store the name as a string and marks as an integer in the dynamically allocated memory.
-
-8.Display the details of each subject
-
-9.Use another for loop to print the name and marks of each subject.
-
-10.Free the allocated memory
-
-11.After all operations are done, call free(s) to release the dynamically allocated memory.
-
-12.Return from the main function
-
-13.End the program by returning 0.
-
-# Program:
-```c
-#include <stdio.h>
-#include <stdlib.h>
-struct subject {
-    char name[50];
-    int marks;
-};
-
-int main() {
-    int n, i;
-    struct subject *s;
-    printf("Enter the number of subjects: ");
-    scanf("%d", &n);
-    
-    s = (struct subject *)malloc(n * sizeof(struct subject));
-    
-    if (s == NULL) {
-       printf("Memory allocation failed!\n");
-       return 1;
-    }
-    for (i = 0; i < n; i++){
-        printf("\nEnter name of subject %d: ", i+1);
-        scanf("%s", s[i].name);
-        printf("Enter marks for %s: ",s[i].name);
-        scanf("%d", &s[i].marks);
-}
-printf("\nSubject Details:\n");
-for (i = 0; i < n; i++) {
-    printf("Subject: %s, Marks: %d\n", s[i].name, s[i].marks);
-}
-free(s);
 return 0;
 }
 ```
 
 
 
+
 # Output:
 
 
-![image](https://github.com/user-attachments/assets/04237534-0a6f-4673-b042-71546114ebce)
+![image](https://github.com/user-attachments/assets/63d347cb-0175-4f8f-8d35-44cfda35a452)
+
+
+
+
+
+
+
+# Result:
+Thus, the program is verified successfully
+ 
+### EXP NO:7 C PROGRAM TO PRINT TEN SPACE-SEPARATED INTEGERS     IN A SINGLE  LINE DENOTING THE FREQUENCY OF EACH DIGIT FROM 0 TO 3 .
+
+# Aim:
+To write a C program to print ten space-separated integers in a single line denoting the frequency of each digit from 0 to 3.
+
+# Algorithm:
+
+1.	Start
+2.	Declare char array a[50] outer loop for each digit from 0 to 3
+3.	Initialize counter c to 0
+4.	For each character in the string print count c for current digit, followed by a space
+5.	Increment h to move to the next digit
+6.	End
+ 
+# Program:
+```c
+#include <stdio.h>
+int main() {
+    char a[50];
+    int i, h, c;
+    printf("Enter a string of digits: ");
+    scanf("%s", a);
+    for (h = 0; h <= 3; h++) {
+        c = 0;
+        for (i = 0; a[i] != '\0'; i++) {
+            if (a[i] - '0' == h) {
+                c++;
+            }
+        }
+        printf("%d ", c);
+    }
+
+    printf("\n");
+    return 0;
+}
+```
+
+
+
+# Output:
+
+
+![image](https://github.com/user-attachments/assets/d3e9a001-2b08-4a8a-92a8-8058a09ef7ad)
+
+
+
+
+
+
+
+# Result:
+Thus, the program is verified successfully
+
+### EXP NO:8 C PROGRAM TO PRINT ALL OF ITS PERMUTATIONS IN STRICT LEXICOGRAPHICAL ORDER.
+
+# Aim:
+To write a C program to print all of its permutations in strict lexicographical order.
+
+# Algorithm:
+
+1.	Start
+2.	Declare variables s (pointer to an array of strings) and n (number of strings)
+
+3.	Memory Allocation
+Dynamically allocate memory for s to store an array of strings
+4.	Input
+Read the number of strings n from the user Dynamically allocate memory for each string in s
+5.	Permutation Generation Loop
+6.	Memory Deallocation
+Free the memory allocated for each string in s Free the memory allocated for s
+7.	End
+ 
+# Program:
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+// Function to swap characters
+void swap(char *x, char *y) {
+    char temp = *x;
+    *x = *y;
+    *y = temp;
+}
+// Function to generate all permutations
+void permute(char *str, int start, int end) {
+     if (start == end) {
+         printf("%s\n", str);
+     } else {
+         for (int i = start; i <= end; i++) {
+             swap(&str[start], &str[i]);
+             permute(str, start + 1, end);
+             swap(&str[start], &str[i]); // backtrack
+         }
+     }
+ }
+
+int main() {
+    char str[100];
+    printf("Enter a string: ");
+    scanf("%s", str);
+    int len = strlen(str);
+    printf("Permutations:\n");
+    permute(str, 0, len - 1);
+    return 0;
+}
+```
+
+
+
+# Output:
+
+
+![image](https://github.com/user-attachments/assets/eba60698-afd8-40a8-a4f8-52370b27e838)
+
+
+
+
+
+
+
+# Result:
+Thus, the program is verified successfully
+ 
+### EXP NO:9 C PROGRAM PRINT A PATTERN OF NUMBERS FROM 1 TO N AS
+SHOWN BELOW.
+
+# Aim:
+To write a C program to print a pattern of numbers from 1 to n as shown below.
+
+# Algorithm:
+
+1.	Start
+2.	Declare integer variables n, i, j, min
+3.	Read the value of n from the user
+4.	Calculate the length of the side of the square matrix: len = n * 2 - 1
+5.	Matrix Generation Loop
+6.	Calculate min as the minimum distance to the borders
+7.	End
+ 
+# Program:
+```c
+#include <stdio.h>
+int main() {
+    int n, i, j, len, min;
+    printf("Enter the value of n: ");
+    scanf("%d", &n);
+    len = n * 2 - 1;
+    for (i = 0; i < len; i++) {
+        for (j = 0; j < len; j++) {
+            min = (i < j) ? i : j;
+            min = (min < len - i - 1) ? min : len - i - 1;
+            min = (min < len - j - 1) ? min : len - j - 1;
+            printf("%d ", n - min);
+    }
+    printf("\n");
+ }
+ return 0;
+}
+```
+
+
+
+# Output:
+
+
+![image](https://github.com/user-attachments/assets/2c15d116-1814-4058-a12c-9d9c97c67440)
+
+
+
+
+
+
+
+# Result:
+Thus, the program is verified successfully
+
+### EXP NO:10 C PROGRAM TO FIND A SQUARE  OF NUMBER USING FUNCTION WITHOUT ARGUMENTS WITH RETURN TYPE
+
+# Aim:
+
+To write a C program that calculates the square of a number using a function that does not take any arguments, but returns the square of the number.
+
+# Algorithm:
+
+1.	Start.
+2.	Define a function square() with no parameters. This function will return an integer value.
+3.	Inside the function:
+o	Declare an integer variable to store the number.
+o	Ask the user to input a number.
+o	Calculate the square of the number (multiply the number by itself).
+o	Return the squared value.
+4.	In the main function:
+o	Call the square() function and display the result.
+5.	End.
+
+# Program:
+```c
+#include <stdio.h>
+int square() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    return num * num;
+}
+int main() {
+   int result = square();
+   printf("The square of the number is: %d\n", result);
+   return 0;
+}
+```
+
+
+
+# Output:
+
+
+![image](https://github.com/user-attachments/assets/88e052a5-480c-4ce4-af63-9838c38aefea)
 
 
 
